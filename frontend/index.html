@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalização de Pedido</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Finalização de Pedido</h1>
+        <div id="carrinho-items">
+            <div class="produto">
+                <p class="item">PS5 - Quantidade: 1</p>
+            </div>
+        </div>
+        <button id="finalizar-compra">Finalizar Compra</button>
+    </div>
+
+    <!-- Modal de status unificado -->
+    <div id="status-modal" class="status-modal" style="display: none;">
+        <div class="status-modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="status-title">Status da Compra</h2>
+            <p id="status-text">Sua compra está sendo processada. Aguarde a confirmação.</p>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

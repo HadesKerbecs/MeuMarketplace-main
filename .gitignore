@@ -1,0 +1,46 @@
+# -----------------------------
+# Terraform
+# -----------------------------
+# Diretórios locais do Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Arquivos de estado (NUNCA versionar)
+*.tfstate
+*.tfstate.*
+
+# Logs de crash
+crash.log
+crash.*.log
+
+# Overrides locais (não devem subir)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Planos locais do Terraform
+*.plan
+
+# -----------------------------
+# Binários / Executáveis
+# -----------------------------
+*.exe
+*.dll
+*.so
+*.dylib
+*.zip
+
+# -----------------------------
+# Windows
+# -----------------------------
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------
+# IDEs / Editores
+# -----------------------------
+.vscode/
+.idea/
+*.iml
